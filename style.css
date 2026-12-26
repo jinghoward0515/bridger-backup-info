@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system,
+    "Noto Sans TC", sans-serif;
+  color: #18334d;
+  background: #f0f4f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.8;
+}
+
+header {
+  padding: 24px;
+  background: #183553;
+  color: white;
+}
+
+header div {
+  max-width: 900px;
+  margin: auto;
+}
+
+header h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+header p {
+  margin: 4px 0 12px;
+  color: #cbd9e6;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #dce5ed;
+}
+
+h1, h2, h3 {
+  line-height: 1.4;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 30px;
+}
+
+h3 {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+a {
+  color: #245e96;
+}
+
+.notice {
+  background: #edf4fa;
+  padding: 20px;
+  border-left: 4px solid #35658e;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 12px 24px 32px;
+  color: #607285;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  main {
+    margin: 16px;
+    padding: 24px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+}
